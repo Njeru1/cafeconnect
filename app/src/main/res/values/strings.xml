@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CaféConnect</string>
+    <string name="tagline">Local flavors, delivered</string>
+
+    <!-- Auth -->
+    <string name="login">Log In</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_hint">you@example.com</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="name_hint">Jane Doe</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="customer">Customer</string>
+    <string name="admin">Admin</string>
+    <string name="select_role">Login as:</string>
+
+    <!-- Home -->
+    <string name="good_morning">Good morning</string>
+    <string name="nearby_cafes">Nearby Cafés</string>
+    <string name="see_all">See all</string>
+    <string name="browse_menu">Browse Menu</string>
+    <string name="search_hint">Search food, cafés…</string>
+    <string name="all">All</string>
+    <string name="breakfast">Breakfast</string>
+    <string name="lunch">Lunch</string>
+    <string name="drinks">Drinks</string>
+    <string name="snacks">Snacks</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="added_to_cart">Added to cart!</string>
+
+    <!-- Cart -->
+    <string name="your_cart">Your Cart</string>
+    <string name="empty_cart">Your cart is empty.\nAdd some delicious items!</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="delivery_fee">Delivery Fee</string>
+    <string name="service_fee">Service Fee</string>
+    <string name="total">Total</string>
+    <string name="proceed_checkout">Proceed to Checkout</string>
+
+    <!-- Checkout -->
+    <string name="checkout">Checkout</string>
+    <string name="delivery_method">Delivery Method</string>
+    <string name="delivery">Delivery</string>
+    <string name="pickup">Pickup</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="address_hint">Enter delivery address</string>
+    <string name="payment">Payment</string>
+    <string name="card_number">Card Number</string>
+    <string name="card_hint">1234 5678 9012 3456</string>
+    <string name="expiry">Expiry</string>
+    <string name="expiry_hint">MM/YY</string>
+    <string name="cvv">CVV</string>
+    <string name="cvv_hint">123</string>
+    <string name="place_order">Place Order</string>
+
+    <!-- Success -->
+    <string name="order_placed">Order Placed!</string>
+    <string name="order_success_msg">Your order has been received and is being prepared.</string>
+    <string name="estimated_delivery">Estimated delivery: 25–35 minutes</string>
+    <string name="track_order">Track Order</string>
+    <string name="back_to_home">Back to Home</string>
+
+    <!-- Admin -->
+    <string name="admin_panel">Admin Panel</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="menu_management">Menu Management</string>
+    <string name="recent_orders">Recent Orders</string>
+    <string name="add_item">+ Add New Item</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="today_orders">Today\'s Orders</string>
+    <string name="revenue">Revenue</string>
+    <string name="menu_items">Menu Items</string>
+    <string name="pending">Pending</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_profile">Profile</string>
+</resources>

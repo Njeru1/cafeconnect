@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/warm_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_header"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="56dp"
+            android:paddingBottom="28dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create Account 🎉"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/cream"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Join CaféConnect today"
+                android:textSize="14sp"
+                android:textColor="@color/text_light"/>
+        </LinearLayout>
+
+        <!-- Tabs -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/espresso"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingBottom="20dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTabLogin"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="Log In"
+                android:textSize="14sp"
+                android:textColor="@color/text_light"
+                app:backgroundTint="#22FFFFFF"
+                app:cornerRadius="12dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTabRegister"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="Register"
+                android:textSize="14sp"
+                app:backgroundTint="@color/caramel"
+                app:cornerRadius="12dp"/>
+        </LinearLayout>
+
+        <!-- Form -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="28dp">
+
+            <TextView style="@style/FieldLabel" android:text="FULL NAME" android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Jane Doe"
+                android:inputType="textPersonName|textCapWords"
+                android:background="@drawable/bg_input"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"/>
+
+            <TextView style="@style/FieldLabel" android:text="EMAIL"
+                android:layout_marginTop="20dp" android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="jane@example.com"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/bg_input"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"/>
+
+            <TextView style="@style/FieldLabel" android:text="PASSWORD"
+                android:layout_marginTop="20dp" android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Create a strong password"
+                android:inputType="textPassword"
+                android:background="@drawable/bg_input"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"/>
+
+            <TextView style="@style/FieldLabel" android:text="CONFIRM PASSWORD"
+                android:layout_marginTop="20dp" android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Repeat your password"
+                android:inputType="textPassword"
+                android:background="@drawable/bg_input"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCreateAccount"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="28dp"
+                android:text="Create Account →"
+                android:textSize="16sp"
+                app:backgroundTint="@color/espresso"
+                app:cornerRadius="16dp"/>
+
+            <TextView
+                android:id="@+id/tvError"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/error"
+                android:textSize="13sp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

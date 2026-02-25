@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="espresso">#2C1810</color>
+    <color name="mocha">#6B3F2A</color>
+    <color name="caramel">#D4845A</color>
+    <color name="golden">#F2A94E</color>
+    <color name="cream">#FFF8F0</color>
+    <color name="warm_white">#FFFDF9</color>
+    <color name="sage">#7A9E7E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A0F0A</color>
+    <color name="text_muted">#8A6F5E</color>
+    <color name="text_light">#B8987A</color>
+    <color name="text_on_dark">#FFF8F0</color>
+
+    <!-- UI -->
+    <color name="border">#EDE0D4</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="input_bg">#FFF8F0</color>
+    <color name="success">#7A9E7E</color>
+    <color name="error">#C0392B</color>
+    <color name="warning_bg">#FFF3E0</color>
+
+    <!-- Status bar -->
+    <color name="status_bar">#2C1810</color>
+</resources>

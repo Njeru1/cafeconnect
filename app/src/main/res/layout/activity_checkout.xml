@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cream">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_header"
+        android:paddingTop="48dp"
+        android:paddingBottom="28dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <TextView
+            android:id="@+id/tvBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back to Cart"
+            android:textSize="13sp"
+            android:textColor="@color/text_light"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Checkout 💳"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/cream"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Delivery Method -->
+            <TextView style="@style/FieldLabel" android:text="DELIVERY METHOD"
+                android:layout_marginBottom="12dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="24dp">
+                <LinearLayout
+                    android:id="@+id/optDelivery"
+                    android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_delivery_opt"
+                    android:selected="true"
+                    android:clickable="true" android:focusable="true">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🛵" android:textSize="26sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delivery" android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="4dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20–30 min" android:textSize="11sp" android:textColor="@color/text_muted"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/optPickup"
+                    android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_delivery_opt"
+                    android:clickable="true" android:focusable="true">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏃" android:textSize="26sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pickup" android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginTop="4dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10–15 min" android:textSize="11sp" android:textColor="@color/text_muted"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Delivery Address -->
+            <TextView style="@style/FieldLabel" android:text="DELIVERY ADDRESS" android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <EditText
+                android:id="@+id/etAddress"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="24dp"
+                android:hint="Enter delivery address"
+                android:inputType="textPostalAddress"
+                android:background="@drawable/bg_input"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"/>
+
+            <!-- Payment -->
+            <TextView style="@style/FieldLabel" android:text="PAYMENT" android:layout_marginBottom="12dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/card_bg">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+
+                    <!-- Visual card -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:orientation="vertical"
+                        android:gravity="bottom"
+                        android:background="@drawable/bg_card_visual"
+                        android:padding="16dp"
+                        android:layout_marginBottom="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•••• •••• •••• 4523" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/cream" android:letterSpacing="0.1"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CARDHOLDER" android:textSize="9sp" android:textColor="#99FFFFFF"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="John Mwangi" android:textSize="12sp" android:textColor="@color/cream"/>
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EXPIRES" android:textSize="9sp" android:textColor="#99FFFFFF"/>
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="06/27" android:textSize="12sp" android:textColor="@color/cream"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView style="@style/FieldLabel" android:text="CARD NUMBER" android:layout_marginBottom="8dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <EditText android:id="@+id/etCardNumber" android:layout_width="match_parent" android:layout_height="52dp"
+                        android:hint="1234 5678 9012 3456" android:inputType="number" android:maxLength="19"
+                        android:background="@drawable/bg_input" android:paddingStart="18dp" android:paddingEnd="18dp"
+                        android:textSize="15sp" android:textColor="@color/text_primary" android:textColorHint="@color/text_muted"
+                        android:layout_marginBottom="14dp"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="8dp">
+                            <TextView style="@style/FieldLabel" android:text="EXPIRY" android:layout_marginBottom="8dp"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                            <EditText android:id="@+id/etExpiry" android:layout_width="match_parent" android:layout_height="52dp"
+                                android:hint="MM/YY" android:inputType="number" android:maxLength="5"
+                                android:background="@drawable/bg_input" android:paddingStart="18dp" android:paddingEnd="18dp"
+                                android:textSize="15sp" android:textColor="@color/text_primary" android:textColorHint="@color/text_muted"/>
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
+                            <TextView style="@style/FieldLabel" android:text="CVV" android:layout_marginBottom="8dp"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                            <EditText android:id="@+id/etCvv" android:layout_width="match_parent" android:layout_height="52dp"
+                                android:hint="123" android:inputType="numberPassword" android:maxLength="4"
+                                android:background="@drawable/bg_input" android:paddingStart="18dp" android:paddingEnd="18dp"
+                                android:textSize="15sp" android:textColor="@color/text_primary" android:textColorHint="@color/text_muted"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Order Total -->
+            <TextView style="@style/FieldLabel" android:text="ORDER TOTAL" android:layout_marginBottom="12dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/card_bg">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Subtotal" android:textSize="14sp" android:textColor="@color/text_primary"/>
+                        <TextView android:id="@+id/tvCoSubtotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/text_primary"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Delivery + Fees" android:textSize="14sp" android:textColor="@color/text_primary"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="KSh 70" android:textSize="14sp" android:textColor="@color/text_primary"/>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" android:layout_marginBottom="12dp"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Total" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/text_primary"/>
+                        <TextView android:id="@+id/tvCoTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/caramel"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Place Order -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPlaceOrder"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="✅ Place Order"
+                android:textSize="16sp"
+                app:backgroundTint="@color/sage"
+                app:cornerRadius="16dp"
+                android:layout_marginBottom="32dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

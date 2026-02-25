@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/espresso"
+    android:padding="40dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎉"
+        android:textSize="80sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order Placed!"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/cream"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your order has been received\nand is being prepared by the café."
+        android:textSize="15sp"
+        android:textColor="@color/text_light"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.5"/>
+
+    <!-- Order number box -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="20dp"
+        android:background="#22FFFFFF"
+        android:padding="20dp"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/tvOrderNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="#CC-20240225-0047"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/golden"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estimated delivery:"
+        android:textSize="13sp"
+        android:textColor="@color/text_light"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="25–35 minutes"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/golden"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBackHome"
+        android:layout_width="wrap_content"
+        android:layout_height="54dp"
+        android:layout_marginTop="32dp"
+        android:text="🏠 Back to Home"
+        android:textSize="15sp"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        app:backgroundTint="@color/caramel"
+        app:cornerRadius="16dp"/>
+
+</LinearLayout>
